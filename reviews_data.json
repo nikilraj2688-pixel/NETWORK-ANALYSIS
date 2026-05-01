@@ -1,0 +1,20 @@
+[
+  {
+    "user": "Rahul",
+    "review": "Product is very good and useful",
+    "rating": 5,
+    "date": "2025-01-10"
+  },
+  {
+    "user": "Anita",
+    "review": "Bad quality, not satisfied",
+    "rating": 2,
+    "date": "2025-01-12"
+  },
+  {
+    "user": "Karan",
+    "review": "Average performance but okay",
+    "rating": 3,
+    "date": "2025-01-15"
+  }
+]
